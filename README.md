@@ -1,52 +1,55 @@
-# 📦 Full Stack IoT Bootcamp – Workshop Downloads  
+# 🚀 Full Stack IoT Bootcamp – Workshop Setup  
 
 <p align="center">
-  <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Logo" width="60" />
-  <img src="https://resources.jetbrains.com/storage/products/webstorm/img/meta/webstorm_logo_300x300.png" alt="WebStorm Logo" width="60" />
-  <img src="https://nodejs.org/static/images/logo.svg" alt="Node.js Logo" width="180" />
-  <img src="https://desktop.github.com/images/desktop-icon.svg" alt="GitHub Logo" width="60" />
+  <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Logo" width="65" style="margin:10px" />
+  <img src="https://resources.jetbrains.com/storage/products/webstorm/img/meta/webstorm_logo_300x300.png" alt="WebStorm Logo" width="65" style="margin:10px" />
+  <img src="https://nodejs.org/static/images/logo.svg" alt="Node.js Logo" width="160" style="margin:10px" />
+  <img src="https://desktop.github.com/images/desktop-icon.svg" alt="GitHub Logo" width="65" style="margin:10px" />
 </p>
 
-Welcome to the **Full Stack IoT Bootcamp**! 🚀  
-Before we kick off, please install the following tools on your system. These are essential for hands-on sessions and project building during the workshop.  
+✨ Welcome to the **Full Stack IoT Bootcamp**!  
+Before we dive in, make sure you’ve got these tools ready. They’ll power all our coding, IoT projects, and collaboration during the workshop.  
 
 ---
 
-## 🛠️ Tools Required  
+## 🛠️ Tools You’ll Need  
 
-### 1️⃣ Visual Studio Code (VS Code) <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Logo" width="25" />  
-- **Description:** A lightweight but powerful code editor, perfect for IoT and web development.  
-- **Download:** [Download VS Code](https://code.visualstudio.com/download)  
-
----
-
-### 2️⃣ WebStorm <img src="https://resources.jetbrains.com/storage/products/webstorm/img/meta/webstorm_logo_300x300.png" alt="WebStorm Logo" width="25" />  
-- **Description:** A professional IDE by JetBrains for modern JavaScript development.  
-- **Download:** [Download WebStorm](https://www.jetbrains.com/webstorm/download/)  
+### 🔹 1. Visual Studio Code (VS Code) <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Logo" width="20" />  
+💡 A lightweight yet powerful code editor, widely used for IoT & web development.  
+👉 [**Download VS Code**](https://code.visualstudio.com/download)  
 
 ---
 
-### 3️⃣ Node.js <img src="https://nodejs.org/static/images/logo.svg" alt="Node.js Logo" width="25" />  
-- **Description:** A JavaScript runtime for building fast, scalable server-side and networking applications.  
-- **Download:** [Download Node.js](https://nodejs.org/en/download/)  
+### 🔹 2. WebStorm <img src="https://resources.jetbrains.com/storage/products/webstorm/img/meta/webstorm_logo_300x300.png" alt="WebStorm Logo" width="20" />  
+💡 A professional IDE by JetBrains designed for modern JavaScript development.  
+👉 [**Download WebStorm**](https://www.jetbrains.com/webstorm/download/)  
 
 ---
 
-### 4️⃣ GitHub Desktop <img src="https://desktop.github.com/images/desktop-icon.svg" alt="GitHub Logo" width="25" />  
-- **Description:** Simplifies version control and collaboration using GitHub.  
-- **Download:** [Download GitHub Desktop](https://desktop.github.com/)  
+### 🔹 3. Node.js <img src="https://nodejs.org/static/images/logo.svg" alt="Node.js Logo" width="20" />  
+💡 A JavaScript runtime for building scalable server-side and networking applications.  
+👉 [**Download Node.js**](https://nodejs.org/en/download/)  
+
+---
+
+### 🔹 4. GitHub Desktop <img src="https://desktop.github.com/images/desktop-icon.svg" alt="GitHub Logo" width="20" />  
+💡 Makes version control & collaboration with GitHub super easy.  
+👉 [**Download GitHub Desktop**](https://desktop.github.com/)  
 
 ---
 
 ## ✅ Installation Checklist  
-- [ ] Installed **VS Code**  
-- [ ] Installed **WebStorm**  
-- [ ] Installed **Node.js** (check by running `node -v` in terminal)  
-- [ ] Installed **GitHub Desktop**  
+
+- [ ] Install **VS Code**  
+- [ ] Install **WebStorm**  
+- [ ] Install **Node.js** (`node -v`)  
+- [ ] Install **GitHub Desktop**  
 
 ---
 
-## 🔍 Quick Verification Commands  
+## 🔍 Quick Verification  
+
+Run these in your terminal after installation:  
 
 ```bash
 node -v
